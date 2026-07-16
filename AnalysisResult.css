@@ -1,0 +1,230 @@
+.analysis-card{
+
+
+    background:#111827;
+
+    border-radius:20px;
+
+    
+
+    border:1px solid rgba(255,255,255,.08);
+
+    box-shadow:0 20px 50px rgba(0,0,0,.35);
+
+}
+
+/* Header */
+
+.analysis-header{
+
+    background:#0d1117;
+
+    padding:20px 25px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    border-bottom:1px solid rgba(255,255,255,.08);
+
+}
+
+.ai-logo{
+
+    width:60px;
+
+    height:60px;
+
+    border-radius:50%;
+
+    background:linear-gradient(135deg,#06b6d4,#2563eb);
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:28px;
+
+}
+
+.analysis-header h4{
+
+    color:white;
+
+    margin:0;
+
+}
+
+.analysis-header small{
+
+    color:#94a3b8;
+
+}
+
+/* Body */
+
+.analysis-body{
+
+    padding:30px;
+
+    color:#e2e8f0;
+
+    line-height:1.9;
+
+    max-height:700px;
+
+   
+
+}
+
+/* Headings */
+
+.analysis-body h1,
+.analysis-body h2,
+.analysis-body h3{
+
+    color:white;
+
+    background:#1f2937;
+
+    padding:14px 18px;
+
+    border-left:5px solid #06b6d4;
+
+    border-radius:10px;
+
+    margin-top:30px;
+
+    margin-bottom:20px;
+
+}
+
+/* Paragraph */
+
+.analysis-body p{
+
+    color:#cbd5e1;
+
+    font-size:15px;
+
+}
+
+/* Lists */
+
+.analysis-body ul{
+
+    list-style:none;
+
+    padding-left:0;
+
+}
+
+.analysis-body li{
+
+    background:#1e293b;
+
+    margin-bottom:12px;
+
+    padding:14px 18px;
+
+    border-radius:10px;
+
+    border-left:4px solid #22c55e;
+
+    transition:.3s;
+
+}
+
+.analysis-body li:hover{
+
+    transform:translateX(5px);
+
+}
+
+/* Inline code */
+
+.analysis-body code{
+
+    background:#0d1117;
+
+    color:#22d3ee;
+
+    padding:4px 8px;
+
+    border-radius:6px;
+
+}
+
+/* Code Block */
+
+.analysis-body pre{
+
+    background:#0d1117;
+
+    padding:20px;
+
+    border-radius:15px;
+
+    border:1px solid #30363d;
+
+    overflow:auto;
+
+    margin-top:20px;
+
+    margin-bottom:20px;
+
+}
+
+.analysis-body pre code{
+
+    background:none;
+
+    padding:0;
+
+    color:#58a6ff;
+
+}
+
+/* Table */
+
+.analysis-body table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+}
+
+.analysis-body table th,
+.analysis-body table td{
+
+    border:1px solid #374151;
+
+    padding:10px;
+
+}
+
+.analysis-body table th{
+
+    background:#1f2937;
+
+}
+
+/* Scroll */
+
+.analysis-body::-webkit-scrollbar{
+
+    width:8px;
+
+}
+
+.analysis-body::-webkit-scrollbar-thumb{
+
+    background:#06b6d4;
+
+    border-radius:10px;
+
+}
